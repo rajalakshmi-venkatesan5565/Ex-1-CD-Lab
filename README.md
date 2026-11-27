@@ -1,6 +1,6 @@
 # Ex-1 IMPLEMENTATION-OF-SYMBOL-TABLE
 # Register Number :212225040327
-# Date : 10/31/2026
+# Date : 11/27/2026
 # AIM :
 ## To write a C program to implement a symbol table.
 # ALGORITHM
